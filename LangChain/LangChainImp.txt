@@ -1,0 +1,93 @@
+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
+
+06fcc18781a3456aa538a55985e9d905.otMprXqlLXQq5MQijNj8x9in
+
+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
+
+https://www.youtube.com/watch?v=7S9SyA5Ezf8
+
+
+
+𝗣𝗔𝗥𝗧 𝟭: 𝗧𝗛𝗘 𝗙𝗢𝗨𝗡𝗗𝗔𝗧𝗜𝗢𝗡𝗦 𝗢𝗙 𝗗𝗘𝗘𝗣 𝗟𝗘𝗔𝗥𝗡𝗜𝗡𝗚 & 𝗡𝗟𝗣
+1. Word2Vec (2013)
+https://lnkd.in/guaZCxMr
+2. Sequence to Sequence Learning (2014)
+https://lnkd.in/gEkh3nMU
+3. Neural Machine Translation (2014)
+https://lnkd.in/gtn3i89c
+4. Adam Optimizer (2014)
+https://lnkd.in/gVRBX4H4
+5. Dropout (2014)
+https://lnkd.in/gu4icww4
+6. Batch Normalization (2015)
+https://lnkd.in/gv7xEcWb
+7. Attention Is All You Need (2017)
+https://lnkd.in/gXVFh6Cp
+8. BERT (2018)
+https://lnkd.in/g55gack4
+9. GPT-3 (2020)
+https://lnkd.in/g7GZDUpF
+
+𝗣𝗔𝗥𝗧 𝟮: 𝗟𝗟𝗠 𝗧𝗥𝗔𝗜𝗡𝗜𝗡𝗚, 𝗔𝗟𝗜𝗚𝗡𝗠𝗘𝗡𝗧 & 𝗥𝗘𝗔𝗦𝗢𝗡𝗜𝗡𝗚
+1. Proximal Policy Optimization (2017)
+https://lnkd.in/g66-8-TC
+2. InstructGPT (2022)
+https://lnkd.in/gnWjQyQn
+3. Constitutional AI (2022)
+https://lnkd.in/gUrQkyJs
+4. Chain-of-Thought Prompting (2022)
+https://lnkd.in/gJYidfNq
+5. Self-Consistency (2022)
+https://lnkd.in/gFwDH5fr
+6. Tree of Thoughts (2023)
+https://lnkd.in/ghUGw948
+7. Direct Preference Optimization - DPO (2023)
+https://lnkd.in/gnSyAy7K
+8. Let’s Verify Step by Step (2023)
+https://lnkd.in/gCeEAqw6
+9. DeepSeek-R1 (2025)
+https://lnkd.in/g6S9_5cD
+
+𝗣𝗔𝗥𝗧 𝟯: 𝗠𝗔𝗞𝗜𝗡𝗚 𝗟𝗟𝗠𝘀 𝗘𝗙𝗙𝗜𝗖𝗜𝗘𝗡𝗧 & 𝗦𝗖𝗔𝗟𝗔𝗕𝗟𝗘
+1. LoRA (2021)
+https://lnkd.in/gtyNxiya
+2. GPTQ (2022)
+https://lnkd.in/gCZQRhii
+3. FlashAttention (2022)
+https://lnkd.in/g2-hsRz2
+4. QLoRA (2023)
+https://lnkd.in/gtq54mrC
+5. PagedAttention (2023)
+https://lnkd.in/ghZYS9Jr
+6. Speculative Decoding (2023)
+https://lnkd.in/gJjQdH2w
+
+𝗣𝗔𝗥𝗧 𝟰: 𝗕𝗘𝗬𝗢𝗡𝗗 𝗧𝗥𝗔𝗡𝗦𝗙𝗢𝗥𝗠𝗘𝗥𝗦
+1. Vision Transformer - ViT (2020)
+https://lnkd.in/grgwrxZH
+2. RoFormer / Rotary Position Embeddings (2021)
+https://lnkd.in/gEpJg7PJ
+3. Switch Transformer (2021)
+https://lnkd.in/gkZgxszb
+4. CLIP (2021)
+https://lnkd.in/ggKvirdv
+5. Latent Diffusion Models (2021)
+https://lnkd.in/g7MYDEHS
+6. Flamingo (2022)
+https://lnkd.in/g7iDCKsd
+7. Whisper (2022)
+https://lnkd.in/gEd8RzDH
+8. Grouped Query Attention - GQA (2023)
+https://lnkd.in/giKgZYJm
+9. Mamba (2023)
+https://lnkd.in/gPBncKPt
+10. Mixtral of Experts (2024)
+https://lnkd.in/gZCBuQvD
+
+𝗣𝗔𝗥𝗧 𝟱: 𝗧𝗛𝗘 𝗘𝗩𝗢𝗟𝗨𝗧𝗜𝗢𝗡 𝗧𝗢𝗪𝗔𝗥𝗗𝗦 𝗔𝗚𝗘𝗡𝗧𝗜𝗖 𝗔𝗜
+1. ReAct (2022)
+https://lnkd.in/gP2zbYY3
+2. Toolformer (2023)
+https://lnkd.in/ggbMciw3
+3. Reflexion (2023)
+https://lnkd.in/gdHWe3nM
