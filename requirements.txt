@@ -37,3 +37,4 @@ langchain-google-genai
 streamlit
 sqlite3
 numpy
+matplotlib
